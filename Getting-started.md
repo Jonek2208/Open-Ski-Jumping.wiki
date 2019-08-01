@@ -18,3 +18,23 @@ Download and install the newest version of Unity Hub from [https://forum.unity.c
 Then install the newest version of Unity 2019 using Unity Hub.
 ## Code editor
 If you do not have favorite one, we recommend use Visual Studio Code - free, open source and lightweight. You can download version that suits your platform from: [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download)
+
+# Git commands
+## Download project to your computer
+* Open git bash console or terminal
+* Clone git repository to your computer `git clone https://github.com/Jonek2208/Open-Ski-Jumping.git`
+* Enter project folder `cd Open-Ski-Jumping`
+* Checkout to cleanBranch (I am very sorry for that) `git checkout cleanBranch`
+
+## Add changes to project
+* Add changes to commit `git add .`
+* Create a commit (with short and brief description of changes you made) `git commit`
+* Pull changes from remote repository `git pull`
+* Push changes `git push`
+
+## You have not done anything important with project and you want to fetch changes from remote repository without pushing your changes
+It is very common situation when you did some "experiments" with project and you want to fetch changes made by someone else. Then you probably would have an error. Try this:
+ 
+`git reset --hard`
+
+`git pull`
