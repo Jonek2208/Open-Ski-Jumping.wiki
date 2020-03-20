@@ -1,30 +1,35 @@
 # Infos
 Contains only information about competitor / competition / tournament that are constant during whole season, without any results
 ## HillInfo
-- kPoint
-- hs
-- pointsPerMeter
-- kPointPoints
-- tailWindPoints
-- headWindPoints
-- gatesSpacing
-- gatePoints
+- kPoint [decimal]
+- hs [decimal]
+- pointsPerMeter [decimal]
+- kPointPoints [decimal]
+- tailWindPoints [decimal]
+- headWindPoints [decimal]
+- gatesSpacing [decimal]
+- gatePoints [decimal]
 
-DistancePoints = kPointPoints + (distance - kPoint) * pointsPerMeter
+## RoundInfo
+- roundType [Normal, KO]
+- outLimitType [None | Normal | Exact ]
+- outLimit [int]
+- useOrdRank [List<bool>]
+- reversedBibs [bool]
+- reassignBibs [bool]
 
 ## EventInfo
-- name
-- hillId
-- eventType {Team | Individual}
-- qualRankType {None | Event | Classification}
-- qualRankId
-- useQualRank (adds qualRank points to event points)
-- inLimitType {None | Normal (ex-aequo on last places) | Exact (no ex-aequo on last places)}
-- inLimit
-- ordRankType {None | Event | Classification}
-- ordRankId
-- roundInfos
-- classifications
+- name [string]
+- hillId [string]
+- eventType [Team | Individual]
+- qualRankType [None | Event | Classification]
+- qualRankId [int]
+- inLimitType [None | Normal | Exact ]
+- inLimit [int]
+- ordRankType [None | Event | Classification]
+- ordRankId [int]
+- roundInfos [List<RoundInfo>]
+- classifications [List<int>]
 
 
 # Results
