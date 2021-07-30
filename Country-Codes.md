@@ -252,4 +252,4 @@ Because there are some countries missing in the IOC standard, the new OSJ standa
 |Yemen                                       |YE    |YEM   |YEM|YEM|
 |Zambia                                      |ZM    |ZMB   |ZAM|ZAM|
 |Zimbabwe                                    |ZW    |ZWE   |ZIM|ZIM|
-|Åland Islands                               |AX    |ALA   |   |   |
+|Åland Islands                               |AX    |ALA   |   |ALA|
